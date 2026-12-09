@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b34">
+  <meta name="description" content="YOU'RE ENOUGH is a welcoming global mental-wellness space with practical resources, wellbeing tools and an AI support companion.">
+  <title>YOU'RE ENOUGH — A space to feel heard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span> A gentle reminder: you deserve care, support and time to heal.</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="You're Enough home">
+      <svg class="brand-mark" viewBox="0 0 64 64" role="img" aria-label="You're Enough emblem">
+        <path d="M32 53C16 43 8 31 13 20c4-9 15-9 19 0 4-9 15-9 19 0 5 11-3 23-19 33Z" fill="none" stroke="currentColor" stroke-width="2.3"/>
+        <path d="M32 45V18m0 17c-8-1-12-5-13-11m13 18c8-1 12-5 13-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <path d="M24 50h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span><strong>YOU'RE ENOUGH</strong><small>MENTAL WELLNESS & SUPPORT</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#explore">Explore</a><a href="#tools">Wellness tools</a><a href="#companion">Talk to us</a><a href="#resources">Get help</a>
+      <a class="nav-cta" href="#companion">Start a conversation <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> A SAFE SPACE FOR EVERY STORY</div>
+        <h1>You are more than<br><em>what you're going through.</em></h1>
+        <p class="hero-lead">Some days are heavier than others. You don't have to have all the answers today. Start wherever you are — we're here to help you find your next gentle step.</p>
+        <div class="hero-actions"><a class="button primary" href="#explore">Explore support <span>↗</span></a><a class="text-link" href="#companion">Talk to your support companion <span>→</span></a></div>
+        <div class="hero-note"><span class="tiny-leaf">✳</span> You're enough. Even on the difficult days.</div>
+      </div>
+      <div class="hero-art">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="sun"></div>
+        <div class="hill hill-back"></div><div class="hill hill-front"></div>
+        <div class="hero-quote"><span>✳</span><p>Healing isn't linear.<br>Give yourself grace.</p><small>A NOTE TO YOURSELF</small></div>
+        <div class="art-caption">BREATHE · BEGIN AGAIN · BELONG</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><b>01</b><span>Learn at your own pace</span></div><div><b>02</b><span>Small steps count</span></div><div><b>03</b><span>Support without judgement</span></div>
+    </section>
+
+    <section class="section" id="explore">
+      <div class="section-heading">
+        <div><div class="eyebrow">UNDERSTANDING YOURSELF</div><h2>What would you like<br>support with?</h2></div>
+        <p>Explore these guides at your own pace. Choose a topic to understand what you may be experiencing, try supportive strategies and discover when to reach out for professional care.</p>
+      </div>
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+
+    <section class="quote-band">
+      <span class="quote-mark">“</span><p>You don't have to see the whole staircase.<br><em>Just take the next step.</em></p><span class="quote-flower">✳</span>
+    </section>
+
+    <section class="section tools-section" id="tools">
+      <div class="section-heading">
+        <div><div class="eyebrow">GENTLE PRACTICES</div><h2>Tools for the<br>moment you're in.</h2></div>
+        <p>These simple activities are not a replacement for care, but they can help you pause, notice what you need and make space for a little calm.</p>
+      </div>
+      <div class="tools-grid">
+        <article class="tool-card breathing-card">
+          <div class="tool-icon">◌</div><div class="eyebrow">01 · RESET</div><h3>A moment to breathe</h3>
+          <p>Try a gentle paced-breathing exercise. Keep it comfortable; return to normal breathing if you feel dizzy or uncomfortable.</p>
+          <div class="breath-stage" id="breathStage"><span id="breathWord">Ready?</span></div>
+          <div class="tool-controls"><button class="button primary small" id="breathStart">Begin exercise</button><span id="breathTimer" class="muted">1 minute</span></div>
+        </article>
+        <article class="tool-card mood-card">
+          <div class="tool-icon">☼</div><div class="eyebrow">02 · CHECK IN</div><h3>How are you feeling?</h3>
+          <p>There is no right answer. Name what is present without judging yourself.</p>
+          <div class="mood-options" id="moodOptions">
+            <button data-mood="Calm" aria-label="Calm">😌<small>Calm</small></button><button data-mood="Okay" aria-label="Okay">🙂<small>Okay</small></button><button data-mood="Low" aria-label="Low">😔<small>Low</small></button><button data-mood="Anxious" aria-label="Anxious">😟<small>Anxious</small></button><button data-mood="Overwhelmed" aria-label="Overwhelmed">😣<small>Overwhelmed</small></button>
+          </div>
+          <p class="feedback" id="moodFeedback" aria-live="polite">Your feelings are welcome here.</p>
+          <small class="privacy-hint">Your check-in stays in this browser on this device.</small>
+        </article>
+        <article class="tool-card journal-card">
+          <div class="tool-icon">✎</div><div class="eyebrow">03 · REFLECT</div><h3>A page for your thoughts</h3>
+          <p>Write a little, or a lot. Your private note is saved only on this device.</p>
+          <label class="sr-only" for="journalText">Private journal entry</label><textarea id="journalText" placeholder="Right now, I'm feeling…"></textarea>
+          <div class="tool-controls"><button class="button outline small" id="saveJournal">Save on this device</button><span class="muted" id="journalStatus">Private journal</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="companion-section" id="companion">
+      <div class="companion-intro">
+        <div class="eyebrow light">A LISTENING SPACE</div><h2>Sometimes, a conversation<br>is a good place to start.</h2>
+        <p>Meet your AI support companion. Share what's on your mind, ask a question or explore a coping strategy. You can take your time.</p>
+        <ul class="companion-points"><li>✳ Gentle, non-judgmental conversation</li><li>✳ Practical wellbeing suggestions</li><li>✳ Guidance towards human support when needed</li></ul>
+        <div class="privacy-callout"><span>⌑</span><div><b>Your privacy matters</b><small>Chats are not saved by this website. Avoid sharing identifying or highly sensitive details. AI is not a substitute for professional or emergency care.</small></div></div>
+      </div>
+      <div class="chat-panel">
+        <div class="chat-top"><div class="bot-avatar">✳</div><div><b>Your Support Companion</b><small><span class="online-dot"></span> Here to listen</small></div><button id="clearChat" class="clear-chat" title="Clear this conversation">↻</button></div>
+        <div class="chat-messages" id="chatMessages" aria-live="polite">
+          <div class="message bot"><span class="message-avatar">✳</span><div class="bubble">Hello. I'm glad you're here. 🌿<br><br>Whatever brought you here today, you don't need to find perfect words. What's been on your mind?</div></div>
+        </div>
+        <div class="suggestions" id="chatSuggestions"><button>I've been feeling anxious</button><button>I need help unwinding</button><button>I just need someone to listen</button></div>
+        <form id="chatForm" class="chat-form"><label class="sr-only" for="chatInput">Write a message</label><input id="chatInput" maxlength="4000" placeholder="Share what's on your mind…" autocomplete="off"><button type="submit" aria-label="Send message">↑</button></form>
+        <div class="chat-foot">AI-generated support · Not a crisis service or medical advice</div>
+      </div>
+    </section>
+
+    <section class="section resources-section" id="resources">
+      <div class="section-heading">
+        <div><div class="eyebrow">YOU DESERVE HUMAN SUPPORT</div><h2>Help is a strength.</h2></div>
+        <p>If you need more support, reaching out to a qualified professional or someone you trust can be an important next step.</p>
+      </div>
+      <div class="resource-grid">
+        <a class="resource-card" href="https://findahelpline.com/" target="_blank" rel="noopener"><span class="resource-icon">◎</span><div><b>Find a helpline</b><p>Find free, confidential emotional support and crisis services by country.</p><strong>Find support worldwide ↗</strong></div></a>
+        <a class="resource-card" href="https://www.befrienders.org/" target="_blank" rel="noopener"><span class="resource-icon">♡</span><div><b>Befrienders Worldwide</b><p>Explore a global network of emotional-support centres.</p><strong>Visit Befrienders ↗</strong></div></a>
+        <a class="resource-card" href="https://www.who.int/health-topics/mental-health" target="_blank" rel="noopener"><span class="resource-icon">✳</span><div><b>World Health Organization</b><p>Learn about mental health, wellbeing and public-health resources.</p><strong>Explore information ↗</strong></div></a>
+      </div>
+      <div class="urgent-note"><div class="urgent-symbol">!</div><div><b>Need urgent help right now?</b><p>If you or someone else is in immediate danger, may act on thoughts of self-harm, or has taken an overdose, contact your local emergency number or go to the nearest emergency department now. If possible, stay with a trusted person. For a country-specific crisis line, visit <a href="https://findahelpline.com/" target="_blank" rel="noopener">Find a Helpline</a>.</p></div></div>
+    </section>
+
+    <section class="closing-cta"><div class="closing-flower">✳</div><div class="eyebrow light">A REMINDER, ALWAYS</div><h2>You are worthy of the<br>same kindness you give others.</h2><p>Take what you need. Leave what you don't. Come back whenever you need a gentle place to begin.</p><a class="button cream" href="#home">Back to the beginning ↑</a></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 53C16 43 8 31 13 20c4-9 15-9 19 0 4-9 15-9 19 0 5 11-3 23-19 33Z" fill="none" stroke="currentColor" stroke-width="2.3"/><path d="M32 45V18m0 17c-8-1-12-5-13-11m13 18c8-1 12-5 13-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span><strong>YOU'RE ENOUGH</strong><small>MENTAL WELLNESS & SUPPORT</small></span></a><p>You're enough. Just as you are.</p><small>© <span id="year"></span> YOU'RE ENOUGH. Built with care.</small><div class="footer-disclaimer">This website offers general educational information and AI-generated supportive conversation. It does not provide diagnosis, treatment, therapy or emergency response.</div></footer>
+
+  <div class="modal-backdrop" id="resourceModal" hidden><section class="resource-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div class="eyebrow" id="modalEyebrow">LEARN & EXPLORE</div><h2 id="modalTitle"></h2><p id="modalIntro"></p><div class="modal-content" id="modalContent"></div><div class="modal-actions"><a class="button primary" href="#companion" id="modalChat">Talk it through ↗</a><button class="button outline" id="modalDone">Close guide</button></div></section></div>
+  <script src="/app.js"></script>
+</body>
+</html>
